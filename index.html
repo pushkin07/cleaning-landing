@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Профессиональная уборка квартир, домов и офисов. Аккуратно, вовремя и по фиксированной цене." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <title>Aurea Clean — профессиональная уборка квартир, домов и офисов</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header" id="top">
+    <div class="container header-wrap">
+      <a class="brand" href="#top" aria-label="Aurea Clean — на главную">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2.75L13.9 8.1L19.25 10L13.9 11.9L12 17.25L10.1 11.9L4.75 10L10.1 8.1L12 2.75Z" fill="currentColor"/>
+            <path d="M18 15.5L18.85 17.65L21 18.5L18.85 19.35L18 21.5L17.15 19.35L15 18.5L17.15 17.65L18 15.5Z" fill="currentColor" opacity="0.78"/>
+          </svg>
+        </span>
+        Aurea Clean
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#services">Услуги</a>
+        <a href="#pricing">Цены</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+37127458319">+371 27 458 319</a>
+        <a class="btn btn-secondary" href="#services">Наши услуги</a>
+        <a class="btn btn-primary" href="#contact">Оставить заявку</a>
+        <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-panel">
+          <span class="burger-lines"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-panel" id="mobile-panel">
+      <div class="container mobile-panel-inner">
+        <nav class="mobile-nav" aria-label="Мобильная навигация">
+          <a href="#services">Услуги</a>
+          <a href="#pricing">Цены</a>
+          <a href="#reviews">Отзывы</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contact">Контакты</a>
+        </nav>
+        <div class="btn-group">
+          <a class="btn btn-secondary" href="tel:+37127458319">Позвонить</a>
+          <a class="btn btn-primary" href="#contact">Оставить заявку</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy" data-reveal>
+          <span class="eyebrow">Профессиональная уборка без лишних хлопот</span>
+          <h1>Чисто, спокойно и вовремя — именно так должна выглядеть уборка.</h1>
+          <p class="lead">
+            Убираем квартиры, дома и офисы аккуратно, без суеты и с понятной стоимостью заранее.
+            Вы просто выбираете удобное время, а мы берём на себя всё остальное.
+          </p>
+
+          <div class="btn-group">
+            <a class="btn btn-primary" href="#contact">Оставить заявку</a>
+            <a class="btn btn-secondary" href="#services">Наши услуги</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-card">
+              <div class="stat-value">4.9/5</div>
+              <div class="stat-label">средняя оценка по отзывам постоянных клиентов</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-value">от 2 часов</div>
+              <div class="stat-label">выезд по городу и быстрый старт уборки</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-value">100%</div>
+              <div class="stat-label">фиксируем цену до начала работ без сюрпризов</div>
+            </div>
+          </div>
+
+          <div class="hero-note">
+            <span aria-hidden="true">✨</span>
+            <span><strong>Первый выезд со скидкой 10%</strong> при заявке через сайт.</span>
+          </div>
+        </div>
+
+        <div class="hero-visual" data-reveal>
+          <div class="hero-card">
+            <img src="https://images.pexels.com/photos/6195277/pexels-photo-6195277.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Профессиональная уборка в современной гостиной" loading="eager" />
+          </div>
+
+          <div class="floating-card top">
+            <div class="badge-row">
+              <span class="icon-badge" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M12 3L18.5 5.5V10.75C18.5 15.1 15.75 18.95 12 20.25C8.25 18.95 5.5 15.1 5.5 10.75V5.5L12 3Z" stroke="currentColor" stroke-width="1.8"/>
+                  <path d="M9 12.1L11 14.1L15.4 9.7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              Проверенные средства
+            </div>
+            <p>Без резкого запаха, безопасно для детей, животных и деликатных поверхностей.</p>
+          </div>
+
+          <div class="floating-card bottom">
+            <div class="badge-row">
+              <span class="icon-badge" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M12 6V12L16 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M21 12C21 16.97 16.97 21 12 21C7.03 21 3 16.97 3 12C3 7.03 7.03 3 12 3C16.97 3 21 7.03 21 12Z" stroke="currentColor" stroke-width="1.8"/>
+                </svg>
+              </span>
+              Удобное время
+            </div>
+            <p>Можно заказать уборку на утро, день или вечер. Подстроимся под ваш график и формат помещения.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Преимущества">
+      <div class="container">
+        <div class="advantages-grid">
+          <article class="card" data-reveal>
+            <div class="advantage-icon" aria-hidden="true">⚡</div>
+            <h3>Быстро</h3>
+            <p>Работаем чётко по плану. Приезжаем вовремя и не растягиваем уборку на весь день.</p>
+          </article>
+
+          <article class="card" data-reveal>
+            <div class="advantage-icon" aria-hidden="true">🫧</div>
+            <h3>Аккуратно</h3>
+            <p>Бережно относимся к мебели, технике, текстилю и мелким деталям интерьера.</p>
+          </article>
+
+          <article class="card" data-reveal>
+            <div class="advantage-icon" aria-hidden="true">🛡️</div>
+            <h3>Безопасно</h3>
+            <p>Используем современные средства и понятные процессы, без агрессивной химии без необходимости.</p>
+          </article>
+
+          <article class="card" data-reveal>
+            <div class="advantage-icon" aria-hidden="true">💳</div>
+            <h3>Фиксированная цена</h3>
+            <p>Согласовываем стоимость заранее. Вы знаете бюджет до начала уборки, а не после.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="services">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Наши услуги</span>
+            <h2>Убираем не “в общем”, а под задачу и формат помещения.</h2>
+          </div>
+          <p class="lead">Можно заказать разовый выезд, регулярную уборку или подготовку помещения после ремонта и переезда.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="card service-card" data-reveal>
+            <div class="service-icon" aria-hidden="true">🏠</div>
+            <div>
+              <h3>Уборка квартиры</h3>
+              <p>Поддерживающая уборка для тех, кто хочет порядок без лишней траты времени.</p>
+            </div>
+            <ul class="service-list">
+              <li>кухня, санузел, пыль, зеркала, полы</li>
+              <li>бережная очистка поверхностей и техники</li>
+              <li>подходит для регулярного графика 1–4 раза в месяц</li>
+            </ul>
+          </article>
+
+          <article class="card service-card" data-reveal>
+            <div class="service-icon" aria-hidden="true">✨</div>
+            <div>
+              <h3>Генеральная уборка</h3>
+              <p>Глубокая проработка зон, которые обычно остаются “на потом”.</p>
+            </div>
+            <ul class="service-list">
+              <li>детальная уборка кухни и санузла</li>
+              <li>плинтусы, фасады, выключатели, труднодоступные места</li>
+              <li>подходит перед приездом гостей, сдачей жилья или сезоном</li>
+            </ul>
+          </article>
+
+          <article class="card service-card" data-reveal>
+            <div class="service-icon" aria-hidden="true">🏢</div>
+            <div>
+              <h3>Уборка офиса</h3>
+              <p>Чистое рабочее пространство без остановки процессов и лишнего шума.</p>
+            </div>
+            <ul class="service-list">
+              <li>рабочие места, переговорные, кухня, входная зона</li>
+              <li>удобный график до или после рабочего дня</li>
+              <li>подходит для небольших и средних офисов</li>
+            </ul>
+          </article>
+
+          <article class="card service-card" data-reveal>
+            <div class="service-icon" aria-hidden="true">🧱</div>
+            <div>
+              <h3>После ремонта</h3>
+              <p>Убираем строительную пыль, следы материалов и подготавливаем пространство к жизни.</p>
+            </div>
+            <ul class="service-list">
+              <li>пыль после работ, окна изнутри, полы, санузел</li>
+              <li>работаем аккуратно с новыми покрытиями</li>
+              <li>подходит для квартир, домов, студий и офисов</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Как мы работаем</span>
+            <h2>Понятный процесс без сложных согласований.</h2>
+          </div>
+          <p class="lead">Обычно всё занимает несколько минут: вы оставляете заявку, мы уточняем детали и подтверждаем время выезда.</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="card step-card" data-reveal>
+            <div class="step-number">1</div>
+            <h3>Заявка</h3>
+            <p>Оставляете заявку на сайте или звоните. Мы уточняем тип помещения, площадь и удобное время.</p>
+          </article>
+
+          <article class="card step-card" data-reveal>
+            <div class="step-number">2</div>
+            <h3>Расчёт</h3>
+            <p>Подтверждаем состав работ и называем стоимость заранее. Без размытых формулировок и скрытых пунктов.</p>
+          </article>
+
+          <article class="card step-card" data-reveal>
+            <div class="step-number">3</div>
+            <h3>Уборка</h3>
+            <p>Приезжает команда с инвентарём и средствами. Работаем спокойно, аккуратно и по согласованному плану.</p>
+          </article>
+
+          <article class="card step-card" data-reveal>
+            <div class="step-number">4</div>
+            <h3>Результат</h3>
+            <p>Вы принимаете работу и оплачиваете только то, что было согласовано заранее. Всё просто.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Стартовые цены</span>
+            <h2>Тарифы, от которых можно отталкиваться уже сейчас.</h2>
+          </div>
+          <p class="lead">Финальная цена зависит от площади, степени загрязнения и дополнительных задач. Но порядок бюджета вы видите сразу.</p>
+        </div>
+
+        <div class="prices-grid">
+          <article class="card price-card" data-reveal>
+            <h3>Квартира</h3>
+            <div class="price-amount">2 490 <span>₽ / от</span></div>
+            <ul class="price-list">
+              <li>поддерживающая уборка до 40 м²</li>
+              <li>средства и инвентарь включены</li>
+              <li>удобно для регулярного графика</li>
+            </ul>
+            <p class="price-note">Подходит для студий, однокомнатных и небольших квартир.</p>
+          </article>
+
+          <article class="card price-card featured" data-reveal>
+            <span class="price-tag">Чаще выбирают</span>
+            <h3>Генеральная уборка</h3>
+            <div class="price-amount">5 900 <span>₽ / от</span></div>
+            <ul class="price-list">
+              <li>глубокая уборка кухни и санузла</li>
+              <li>сложные зоны и накопившаяся пыль</li>
+              <li>понятный расчёт перед выездом</li>
+            </ul>
+            <p class="price-note">Хороший вариант перед сдачей жилья, после сезона или перед важным событием.</p>
+          </article>
+
+          <article class="card price-card" data-reveal>
+            <h3>Офис / после ремонта</h3>
+            <div class="price-amount">120 <span>₽ / м² от</span></div>
+            <ul class="price-list">
+              <li>расчёт по площади и объёму задач</li>
+              <li>гибкое время выезда</li>
+              <li>подходит для офисов, студий и домов</li>
+            </ul>
+            <p class="price-note">Для точного расчёта лучше отправить фото или короткое описание объекта.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews">
+      <div class="container reviews-wrap">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Отзывы клиентов</span>
+            <h2>Люди возвращаются не только из-за чистоты, но и из-за спокойного сервиса.</h2>
+          </div>
+          <p class="lead">Ниже несколько типичных отзывов, которые чаще всего мы слышим после уборки.</p>
+        </div>
+
+        <div class="reviews-slider" data-reveal>
+          <div class="reviews-track" id="reviewsTrack">
+            <div class="review-slide">
+              <article class="card review-card">
+                <div>
+                  <div class="review-stars">★★★★★</div>
+                  <p class="review-text">«Заказывала генеральную уборку перед приездом родителей. Приехали вовремя, всё сделали спокойно и без лишних разговоров. Особенно понравилось, что кухня и ванная реально стали выглядеть свежо, а цена не изменилась после уборки.»</p>
+                </div>
+                <div class="review-author">
+                  <div class="author-meta">
+                    <strong>Марина С.</strong>
+                    <span class="muted">двухкомнатная квартира</span>
+                  </div>
+                  <span class="muted">генеральная уборка</span>
+                </div>
+              </article>
+            </div>
+
+            <div class="review-slide">
+              <article class="card review-card">
+                <div>
+                  <div class="review-stars">★★★★★</div>
+                  <p class="review-text">«Нужна была регулярная уборка офиса по вечерам, чтобы не мешать команде. Всё организовали без долгих согласований. Чисто, аккуратно, сотрудники на следующий день это сразу заметили.»</p>
+                </div>
+                <div class="review-author">
+                  <div class="author-meta">
+                    <strong>Игорь П.</strong>
+                    <span class="muted">офис 85 м²</span>
+                  </div>
+                  <span class="muted">еженедельная уборка</span>
+                </div>
+              </article>
+            </div>
+
+            <div class="review-slide">
+              <article class="card review-card">
+                <div>
+                  <div class="review-stars">★★★★★</div>
+                  <p class="review-text">«После ремонта было очень много мелкой пыли и я переживала за новые поверхности. Команда отработала аккуратно, без спешки и без повреждений. Уже в этот же день можно было спокойно заносить вещи.»</p>
+                </div>
+                <div class="review-author">
+                  <div class="author-meta">
+                    <strong>Елена В.</strong>
+                    <span class="muted">новая квартира после ремонта</span>
+                  </div>
+                  <span class="muted">уборка после ремонта</span>
+                </div>
+              </article>
+            </div>
+
+            <div class="review-slide">
+              <article class="card review-card">
+                <div>
+                  <div class="review-stars">★★★★★</div>
+                  <p class="review-text">«Понравилось, что можно было просто отправить фото и быстро получить понятный расчёт. Без навязывания лишних услуг. Для меня это был редкий случай, когда сервис действительно ощущается взрослым и собранным.»</p>
+                </div>
+                <div class="review-author">
+                  <div class="author-meta">
+                    <strong>Александр К.</strong>
+                    <span class="muted">частный дом</span>
+                  </div>
+                  <span class="muted">разовый выезд</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-controls">
+          <div class="slider-dots" id="reviewDots" aria-label="Навигация по отзывам"></div>
+          <div class="review-nav">
+            <button class="slider-btn" type="button" id="prevReview" aria-label="Предыдущий отзыв">←</button>
+            <button class="slider-btn" type="button" id="nextReview" aria-label="Следующий отзыв">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">До / после</span>
+            <h2>Наглядный результат, который видно не только на фото, но и в ощущении пространства.</h2>
+          </div>
+          <p class="lead">Ниже показаны примеры в формате до и после. На реальных объектах состав работ согласовывается индивидуально.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <article class="card gallery-card" data-reveal>
+            <div class="gallery-compare">
+              <div class="gallery-side before">
+                <img src="https://images.pexels.com/photos/6195277/pexels-photo-6195277.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Пример помещения до уборки" loading="lazy" />
+                <span class="gallery-label">До</span>
+              </div>
+              <div class="gallery-side after">
+                <img src="https://images.pexels.com/photos/6195277/pexels-photo-6195277.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Пример помещения после уборки" loading="lazy" />
+                <span class="gallery-label">После</span>
+              </div>
+            </div>
+            <div class="gallery-copy">
+              <h3>Гостиная и общие зоны</h3>
+              <p>Глубокая очистка поверхностей, уход за полом, стеклом и зонами, которые сильнее всего собирают бытовую пыль.</p>
+            </div>
+          </article>
+
+          <article class="card gallery-card" data-reveal>
+            <div class="gallery-compare">
+              <div class="gallery-side before">
+                <img src="https://images.pexels.com/photos/3616735/pexels-photo-3616735.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Помещение до уборки после ремонта" loading="lazy" />
+                <span class="gallery-label">До</span>
+              </div>
+              <div class="gallery-side after">
+                <img src="https://images.pexels.com/photos/3616735/pexels-photo-3616735.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Помещение после уборки после ремонта" loading="lazy" />
+                <span class="gallery-label">После</span>
+              </div>
+            </div>
+            <div class="gallery-copy">
+              <h3>После ремонта</h3>
+              <p>Убираем строительную пыль, мелкий мусор и приводим помещение в состояние, в котором уже можно спокойно жить или работать.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container faq-grid">
+        <div data-reveal>
+          <span class="eyebrow">FAQ</span>
+          <h2>Частые вопросы до заказа.</h2>
+          <p class="lead" style="margin-top: 18px;">Собрали ответы на то, что клиенты обычно спрашивают перед первым выездом.</p>
+        </div>
+
+        <div class="faq-side">
+          <div class="faq-list" data-reveal>
+            <article class="card faq-item">
+              <button class="faq-question" type="button" aria-expanded="false">
+                <span>Сколько по времени занимает уборка?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer">
+                <div class="faq-answer-inner">
+                  Всё зависит от площади и формата уборки. Поддерживающая уборка квартиры обычно занимает от 2 до 4 часов, генеральная — дольше.
+                </div>
+              </div>
+            </article>
+
+            <article class="card faq-item">
+              <button class="faq-question" type="button" aria-expanded="false">
+                <span>Нужно ли что-то покупать заранее?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer">
+                <div class="faq-answer-inner">
+                  Нет. Мы приезжаем со своими средствами и инвентарём. Если у вас есть пожелания по конкретным средствам, их можно обсудить заранее.
+                </div>
+              </div>
+            </article>
+
+            <article class="card faq-item">
+              <button class="faq-question" type="button" aria-expanded="false">
+                <span>Можно ли заказать уборку на вечер или выходной?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer">
+                <div class="faq-answer-inner">
+                  Да. Мы стараемся подстраиваться под график клиента. Для вечерних и выходных слотов лучше оставить заявку заранее.
+                </div>
+              </div>
+            </article>
+
+            <article class="card faq-item">
+              <button class="faq-question" type="button" aria-expanded="false">
+                <span>Как рассчитывается цена?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer">
+                <div class="faq-answer-inner">
+                  Цена зависит от площади, формата уборки и состояния помещения. Мы всегда подтверждаем стоимость до начала работ, чтобы не было неожиданностей.
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <aside class="trust-box" data-reveal>
+            <h3>Нужна точная стоимость?</h3>
+            <p>Оставьте заявку и коротко опишите помещение. Можно указать площадь, количество комнат или просто написать, что нужно убрать. Ответим с расчётом и свободными окнами.</p>
+            <div class="btn-group" style="margin-top: 22px;">
+              <a class="btn btn-primary" href="#contact">Получить расчёт</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="contact">
+      <div class="container contact-grid">
+        <div class="card contact-card" data-reveal>
+          <span class="eyebrow">Контакты</span>
+          <h2>Оставьте заявку, и мы свяжемся с вами в ближайшее время.</h2>
+          <p>Подойдём для разовых задач и регулярного обслуживания. Можно описать объект текстом, указать площадь или просто написать удобное время для связи.</p>
+          <ul class="contact-list">
+            <li>принимаем заявки ежедневно с 8:00 до 21:00</li>
+            <li>работаем с квартирами, домами, офисами и помещениями после ремонта</li>
+            <li>можно согласовать разовый выезд или постоянный график</li>
+          </ul>
+        </div>
+
+        <div class="card form-card" data-reveal>
+          <form id="contactForm" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="name">Ваше имя</label>
+                <input id="name" name="name" type="text" placeholder="Например, Анна" required />
+              </div>
+
+              <div class="field">
+                <label for="phone">Телефон</label>
+                <input id="phone" name="phone" type="tel" placeholder="+371 27 458 319" required />
+              </div>
+
+              <div class="field full">
+                <label for="service">Какая услуга нужна</label>
+                <select id="service" name="service" required>
+                  <option value="">Выберите вариант</option>
+                  <option value="apartment">Уборка квартиры</option>
+                  <option value="general">Генеральная уборка</option>
+                  <option value="office">Уборка офиса</option>
+                  <option value="renovation">Уборка после ремонта</option>
+                </select>
+              </div>
+
+              <div class="field full">
+                <label for="message">Комментарий</label>
+                <textarea id="message" name="message" placeholder="Например: квартира 56 м², нужна уборка в субботу после 14:00"></textarea>
+              </div>
+
+              <div class="field full">
+                <label class="checkbox" for="consent">
+                  <input id="consent" name="consent" type="checkbox" required />
+                  <span>Я согласен(а) на обработку заявки и обратную связь по указанным контактам.</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="btn-group" style="margin-top: 18px;">
+              <button class="btn btn-primary" type="submit">Отправить заявку</button>
+            </div>
+            <p class="form-note">Обычно отвечаем в течение 10–15 минут в рабочее время.</p>
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#top">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2.75L13.9 8.1L19.25 10L13.9 11.9L12 17.25L10.1 11.9L4.75 10L10.1 8.1L12 2.75Z" fill="currentColor"/>
+                <path d="M18 15.5L18.85 17.65L21 18.5L18.85 19.35L18 21.5L17.15 19.35L15 18.5L17.15 17.65L18 15.5Z" fill="currentColor" opacity="0.78"/>
+              </svg>
+            </span>
+            Aurea Clean
+          </a>
+          <p>Современный клининг для квартир, домов и офисов. Чисто, понятно по цене и удобно по времени.</p>
+        </div>
+
+        <div>
+          <div class="footer-title">Разделы</div>
+          <ul class="footer-list">
+            <li><a href="#services">Услуги</a></li>
+            <li><a href="#pricing">Цены</a></li>
+            <li><a href="#reviews">Отзывы</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-title">Контакты</div>
+          <ul class="footer-list">
+            <li><a href="tel:+37127458319">+371 27 458 319</a></li>
+            <li><a href="mailto:hello@crystalclean.example">hello@crystalclean.example</a></li>
+            <li>Ежедневно, 8:00–21:00</li>
+            <li>Выезд по городу и ближайшим районам</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Aurea Clean. Все права защищены.</span>
+        <span>Сайт создан в демонстрационных целях для портфолио.</span>
+      </div>
+    </div>
+  </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
